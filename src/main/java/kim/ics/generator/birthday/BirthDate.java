@@ -8,7 +8,6 @@ import kim.ics.util.LocalDateUtils;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
-import lombok.extern.slf4j.Slf4j;
 import org.springframework.util.Assert;
 import org.springframework.util.StringUtils;
 
@@ -19,7 +18,6 @@ import java.time.Year;
  * birthDate 出生日期，只有一个
  * birthday 生日，每年都有
  */
-@Slf4j
 @Data
 @AllArgsConstructor
 @NoArgsConstructor

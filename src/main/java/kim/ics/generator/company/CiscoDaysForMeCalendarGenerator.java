@@ -4,7 +4,6 @@ import kim.ics.calenar.MyCalendar;
 import kim.ics.util.CsvUtils;
 import kim.ics.util.Md5UidGenerator;
 import lombok.SneakyThrows;
-import lombok.extern.slf4j.Slf4j;
 import net.fortuna.ical4j.model.component.VEvent;
 import net.fortuna.ical4j.model.property.Transp;
 import net.fortuna.ical4j.model.property.XProperty;
@@ -18,7 +17,6 @@ import java.util.Locale;
 
 import static kim.ics.calenar.Consts.GENERATED_HOME;
 
-@Slf4j
 public class CiscoDaysForMeCalendarGenerator {
     public static final String CALENDAR_NAME = "Cisco Day for me";
     public static final String FILE_NAME = CALENDAR_NAME.toLowerCase(Locale.ROOT).replace(' ', '-'); // cisco-days-for-me

@@ -10,6 +10,7 @@ import net.fortuna.ical4j.model.property.Transp;
 import net.fortuna.ical4j.model.property.XProperty;
 
 import java.time.LocalDate;
+import java.time.ZoneId;
 import java.util.Collections;
 
 @Slf4j
@@ -25,7 +26,7 @@ public class ExampleCalendarGenerator {
         cal.add(new Categories("生日"));
         cal.add(new XProperty("X-APPLE-SPECIAL-DAY", "TRUE"));
 
-        LocalDate today = LocalDate.now();
+        LocalDate today = LocalDate.now(ZoneId.systemDefault());
         VEvent vEvent = new VEvent(today, "Christmas Day");
         vEvent.add(new Md5UidGenerator("Family Birthdays", today).generateUid());
 
