@@ -25,7 +25,7 @@
         <ical4j.version>4.5.0</ical4j.version>
         <lombok.version>1.18.48</lombok.version>
 
-        <versions-maven-plugin.version>2.25.3</versions-maven-plugin.version>
+        <versions-maven-plugin.version>2.26.0</versions-maven-plugin.version>
     </properties>
 
     <dependencies>
